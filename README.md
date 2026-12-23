@@ -26,9 +26,12 @@ its missing because i deleted it accidentally but remake soon
 ### postmarketOS/nura build system knowledge and alpine packaging fundamentals
 https://git.disroot.org/librecat/aports (moving to github soon)
 
-### c + lua package manager attempt
+### KittyLinux
+A abuild(forked) and apk-tools but glibc based private/non-community Linux distribution for general use and embedded systems R&D
 
-~~very work in progress and no clear vision but its called kittypkg or hyperpkg in https://git.disroot.org/librecat and https://git.disroot.org/kittylinux~~ disroot has temporary outage and i decided to use python to serialize and deserialize alpine APKBUILD files
+
+More information on Codeberg: https://codeberg.org/kittylinux
+
 
 you can find me on linkedin or kariyer.net
 
