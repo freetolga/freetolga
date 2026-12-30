@@ -1,51 +1,54 @@
-## Hi there 👋
+## Hi there I am Tolga 👋
 
-I am a electrical-electronics engineering student that loves studying anything intresting deeply
+I'm an Electrical & Electronics Engineering student who enjoys diving deep into Electronics, Linux, and Embedded Software.
 
-I'm currently learning: ThreadX RTOS with STM32 black pill
+**Currently exploring:** ThreadX RTOS on STM32 Black Pill (`STM32F411CEU6`), bare-metal bring-up, and custom Linux distributions.
 
-## Project Hall of Fame
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Gentoo](https://img.shields.io/badge/Gentoo-54487A?style=flat&logo=gentoo&logoColor=white)
+![OpenRC](https://img.shields.io/badge/OpenRC-333333?style=flat&logo=openrc&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white)
 
-### Gentoo Phone and server
-i have a bad wiki page on gentoo wiki https://wiki.gentoo.org/wiki/User:Librecat/Redmi_Note_12_Pro_4G(sweet_k6a) but i once got gentoo running on this postmarketOS phone with custom pacakged SXMO https://sxmo.org working good enough as a demo but i didnt package the qualcomm modem daemons so it was a wierd and dumb phone and i also didnt package the entire SXMO suite but good enough?
+---
 
+## Featured Projects
 
-i also have a few gentoo server attempts
+### [KittyLinux](https://codeberg.org/kittylinux)
+An independent, snapshot-based **slowroll Linux distribution** targeting x86 systems for daily use and embedded systems R&D.
+- Built around a **forked `abuild` and `apk-tools` toolchain** with a **glibc** userland instead of musl.
+- Isolated, rootless build workflow producing both `.apk` packages and SquashFS layers.
+- Custom `linux-cachyos-lts` kernel configuration paired with a static BusyBox initramfs (`kittyinitrd.sh`).
+- Hardened system design with `OpenRC` and `eudev`, focusing on clean, maintainable internals and minimal attack surface.
 
-### HyperbolaBSD debugging
-i made the /sbin/init in userspace-alpha work by static linking it and many other(about half) binaries by editing common makefiles like bsd.prog.mk instead of the program specfiic makefiles and also somehow made it cross-compile from a linux environment by making the openbsd based kernel boot from ext2(nothing special) and made a boot image builder using grub2
+### BlueOS (Bare-Metal Custom OS)
+A custom operating system experiment targeting the original **Spreadtrum SoC** inside a Samsung B310E feature phone.
+- Focused on native hardware bring-up and driving the original display directly rather than relying on external dev boards.
+- Dreaming of evolving it into a broader ecosystem (**CupriteOS** — 2.x rewrite of BlueOS / **Azurite** — a systems programming language idea with DSP & deterministic reliability / **Malachite** — embedded-focused C 2D graphics library) with a REPL-based graphing calculator MVP in mind.
 
-also i made the kernel build on macOS(documented in https://git.disroot.org/librecat/librewiki) and debugged it a bit
+---
 
-i also tired to rebase old gcc 8.5 fork on 12.5 or 16.0 during its beta phase and tried backporting basic c++ features from 13.5/14.4 to 12.5 but failed but i know the general process
+## Systems & Linux Depth
 
-### pokemeerald dynamic battle factory team script
+### Mobile Linux Bring-Up & Packaging
+- **Gentoo on Mobile (`sweet_k6a`, now `uke`):** Booted Gentoo Linux on a Redmi Note 12 Pro 4G and planning to do the same on Xiaomi Pad 7 (using postmarketOS as a base) with a custom-packaged [SXMO](https://sxmo.org) environment. Documented on the [Gentoo Wiki](https://wiki.gentoo.org/wiki/User:Librecat/Redmi_Note_12_Pro_4G(sweet_k6a)).
+- **Alpine / postmarketOS Packaging:** Hands-on experience with `abuild` / `aports` workflows and mobile Linux packaging fundamentals — [librecat/aports](https://git.disroot.org/librecat/aports) and [kittylinux/lfs-apkbuild](https://codeberg.org/kittylinux/lfs-apkbuild) *(migrating to GitHub)*.
+- **Personal Gentoo Overlay & Servers:** Maintained custom hardened Gentoo profiles, local ebuild bumps, and headless Linux server setups locally.
 
-its missing because i deleted it accidentally but remake soon
+### Former HyperbolaBSD & Toolchain Engineering
+- **Userspace & Cross-Compilation:** Got `/sbin/init` running in `userspace-alpha` by statically linking core binaries via common makefiles (`bsd.prog.mk`). Enabled Linux-to-HyperbolaBSD cross-compilation, `ext2` root boot support, and a GRUB2-based boot image builder.
+- **macOS Kernel Build:** Ported and debugged the kernel build workflow on macOS, documented in [librewiki](https://git.disroot.org/librecat/librewiki).
+- **GCC Maintenance Experiments:** Explored rebasing an older GCC 8.5 fork onto GCC 12.5 / 16.0 (beta) and backporting C++ features from GCC 13.5 / 14.4 to 12.5.
 
-### postmarketOS/nura build system knowledge and alpine packaging fundamentals
-https://git.disroot.org/librecat/aports (moving to github soon)
+### Little Side Projects
+- **Pokémon Emerald Dynamic Battle Factory Script:** A script for dynamic Battle Factory team generation.
+- **FM Demo:** Showcasing frequency modulation (FM) for a lecture project using `wxWidgets` and a `wxMathPlot` fork.
 
-### KittyLinux
-A abuild(forked) and apk-tools but glibc based private/non-community Linux distribution for general use and embedded systems R&D
+---
 
-
-More information on Codeberg: https://codeberg.org/kittylinux
-
-
-you can find me on linkedin or kariyer.net
-
-<!--
-**freetolga/freetolga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Find Me
+- **LinkedIn** / **Kariyer.net**
+- **Codeberg:** [codeberg.org/kittylinux](https://codeberg.org/kittylinux)
