@@ -51,7 +51,7 @@ A custom operating system experiment targeting the original **Spreadtrum SoC** i
 ### Little Side Projects
 - **Pokémon Emerald Dynamic Battle Factory Script:** A script for dynamic Battle Factory team generation.
 - **FM Demo:** Showcasing frequency modulation (FM) for a lecture project using `wxWidgets` and a `wxMathPlot` fork.
-- **Gemma 4 Fine-tuning:** I tried to fine-tune Gemma4 on Google Colab to see if i could get better C99 codegen out of it
+- **Gemma 4 Fine-tuning:** I tried to fine-tune `gemma4:12b` on Google Colab to see if i could get better C99 codegen out of it
 
 ---
 
