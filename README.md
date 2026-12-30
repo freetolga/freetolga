@@ -1,4 +1,4 @@
-## Hi there I am Tolga 👋
+## Hi there, I am Tolga 👋
 
 I'm an Electrical & Electronics Engineering student who enjoys diving deep into Electronics, Linux, and Embedded Software.
 
@@ -22,8 +22,8 @@ An independent, snapshot-based **slowroll Linux distribution** targeting x86 sys
 - Built around a **forked `abuild` and `apk-tools` toolchain** with a **glibc** userland instead of musl.
 - Isolated, rootless build workflow producing both `.apk` packages and later SquashFS layers.
 - Custom `linux-cachyos-lts` kernel configuration paired with a static BusyBox initramfs (`kittyinitrd.sh`).
-- Hardened system design with `OpenRC` and `eudev`, focusing on clean, maintainable internals and minimal attack surface and reproducible builds.
-- **Main philosophy:** Easy to use, Easy to maintain
+- Hardened system design with `OpenRC` and `eudev`, focusing on clean, maintainable internals, minimal attack surface, and reproducible builds.
+- **Main philosophy:** Easy to use, easy to maintain.
 
 ### BlueOS (Bare-Metal Custom OS)
 A custom operating system experiment targeting the original **Spreadtrum SoC** inside a Samsung B310E feature phone.
