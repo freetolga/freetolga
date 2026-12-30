@@ -2,7 +2,7 @@
 
 I'm an Electrical & Electronics Engineering student who enjoys diving deep into Electronics, Linux, and Embedded Software.
 
-**Currently exploring:** ThreadX RTOS on STM32 Black Pill (`STM32F411CEU6`), bare-metal bring-up, and custom Linux distributions.
+**Currently exploring:** FreeRTOS on STM32 Black Pill (`STM32F411CEU6`), bare-metal bring-up, and custom Linux distributions.
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
