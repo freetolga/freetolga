@@ -2,7 +2,9 @@
 
 I'm an Electrical & Electronics Engineering student who enjoys diving deep into Electronics, Linux, and Embedded Software.
 
-**Currently exploring:** FreeRTOS on STM32 Black Pill (`STM32F411CEU6`), bare-metal bring-up, and custom Linux distributions.
+**Currently exploring:**
+- **Embedded & Systems:** FreeRTOS, ARM & RISC-V microcontrollers, bare-metal bring-up, custom Linux distributions, and modern C alternatives (and their trade-offs)
+- **Hardware & Electronics:** PCB design, power electronics, and audio amplifiers
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
