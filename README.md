@@ -20,9 +20,10 @@ I'm an Electrical & Electronics Engineering student who enjoys diving deep into 
 ### [KittyLinux](https://codeberg.org/kittylinux)
 An independent, snapshot-based **slowroll Linux distribution** targeting x86 systems for daily use and embedded systems R&D.
 - Built around a **forked `abuild` and `apk-tools` toolchain** with a **glibc** userland instead of musl.
-- Isolated, rootless build workflow producing both `.apk` packages and SquashFS layers.
+- Isolated, rootless build workflow producing both `.apk` packages and later SquashFS layers.
 - Custom `linux-cachyos-lts` kernel configuration paired with a static BusyBox initramfs (`kittyinitrd.sh`).
-- Hardened system design with `OpenRC` and `eudev`, focusing on clean, maintainable internals and minimal attack surface.
+- Hardened system design with `OpenRC` and `eudev`, focusing on clean, maintainable internals and minimal attack surface and reproducible builds.
+- **Main philosophy:** Easy to use, Easy to maintain
 
 ### BlueOS (Bare-Metal Custom OS)
 A custom operating system experiment targeting the original **Spreadtrum SoC** inside a Samsung B310E feature phone.
